@@ -1,0 +1,34 @@
+{
+  "products": [
+    {
+      "name": "Candonga Dorada",
+      "price": "$6.000 COP",
+      "image": "images/candonga-dorada.jpg"
+    },
+    {
+      "name": "Aretes Corazón",
+      "price": "$6.000 COP",
+      "image": "images/aretes-corazon.jpg"
+    },
+    {
+      "name": "Aretes Chic",
+      "price": "$6.000 COP",
+      "image": "images/aretes-chic.jpg"
+    },
+    {
+      "name": "Candonga Textura",
+      "price": "$12.000 COP",
+      "image": "images/candonga-textura.jpg"
+    },
+    {
+      "name": "Aretes Tulipán",
+      "price": "$12.000 COP",
+      "image": "images/aretes-tulipan.jpg"
+    },
+    {
+      "name": "Aretes Circón Verde",
+      "price": "$12.000 COP",
+      "image": "images/aretes-circon.jpg"
+    }
+  ]
+}
