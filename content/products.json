@@ -29,6 +29,176 @@
       "name": "Aretes Circón Verde",
       "price": "$12.000 COP",
       "image": "images/aretes-circon.jpg"
+    },
+    {
+      "name": "Topos y aretes largos",
+      "price": "$12.000 COP",
+      "image": "images/mini-00.jpg"
+    },
+    {
+      "name": "Topos y aretes largos",
+      "price": "$12.000 COP",
+      "image": "images/mini-01.jpg"
+    },
+    {
+      "name": "Juego de collar y aretes",
+      "price": "$12.000 COP",
+      "image": "images/mini-02.jpg"
+    },
+    {
+      "name": "Aretes simple corazón | Ref. 82",
+      "price": "$5.000 COP",
+      "image": "images/mini-03.jpg"
+    },
+    {
+      "name": "Aretes vintage | Ref. 44",
+      "price": "$5.000 COP",
+      "image": "images/mini-04.jpg"
+    },
+    {
+      "name": "Candonga con textura | Ref. 73",
+      "price": "$12.000 COP",
+      "image": "images/mini-05.jpg"
+    },
+    {
+      "name": "Candonga con textura | Ref. 31",
+      "price": "$15.000 COP",
+      "image": "images/mini-06.jpg"
+    },
+    {
+      "name": "Anillo ajustable",
+      "price": "$7.000 COP",
+      "image": "images/mini-07.jpg"
+    },
+    {
+      "name": "Falda de lentejuelas",
+      "price": "$50.000 COP",
+      "image": "images/mini-08.jpg"
+    },
+    {
+      "name": "Vestido casual",
+      "price": "$40.000 COP",
+      "image": "images/mini-09.jpg"
+    },
+    {
+      "name": "Sutil arete de cadena con colgante de calavera",
+      "price": "$12.000 COP",
+      "image": "images/mini-10.jpg"
+    },
+    {
+      "name": "Topos y aretes",
+      "price": "$12.000 COP",
+      "image": "images/mini-11.jpg"
+    },
+    {
+      "name": "Aretes y topos",
+      "price": "$12.000 COP",
+      "image": "images/mini-12.jpg"
+    },
+    {
+      "name": "Aretes del árbol de la vida y topos",
+      "price": "$12.000 COP",
+      "image": "images/mini-13.jpg"
+    },
+    {
+      "name": "Topos y arete largo luna azul",
+      "price": "$12.000 COP",
+      "image": "images/mini-14.jpg"
+    },
+    {
+      "name": "Topos y candongas",
+      "price": "$12.000 COP",
+      "image": "images/mini-15.jpg"
+    },
+    {
+      "name": "Topos más aretes largos",
+      "price": "$12.000 COP",
+      "image": "images/mini-16.jpg"
+    },
+    {
+      "name": "Delicados aretes de Calavera",
+      "price": "$10.000 COP",
+      "image": "images/mini-17.jpg"
+    },
+    {
+      "name": "Topos y aretes largos",
+      "price": "$10.000 COP",
+      "image": "images/mini-18.jpg"
+    },
+    {
+      "name": "Topos y aretes largos",
+      "price": "$10.000 COP",
+      "image": "images/mini-19.jpg"
+    },
+    {
+      "name": "Moña gótica plateada",
+      "price": "$8.000 COP",
+      "image": "images/mini-20.jpg"
+    },
+    {
+      "name": "Aretes de Garrita",
+      "price": "$6.000 COP",
+      "image": "images/mini-21.jpg"
+    },
+    {
+      "name": "Collar y Aretes mariposa | Ref. 100",
+      "price": "$12.000 COP",
+      "image": "images/mini-22.jpg"
+    },
+    {
+      "name": "Gargantilla azul de doble lazo con corazón dorado | Ref. 3",
+      "price": "$12.000 COP",
+      "image": "images/mini-23.jpg"
+    },
+    {
+      "name": "Cartuchera para maquillaje y accesorios | Ref. 6",
+      "price": "$12.000 COP",
+      "image": "images/mini-24.jpg"
+    },
+    {
+      "name": "Candongas doradas | Ref. 32",
+      "price": "$6.000 COP",
+      "image": "images/mini-25.jpg"
+    },
+    {
+      "name": "Candongas",
+      "price": "$12.000 COP",
+      "image": "images/mini-26.jpg"
+    },
+    {
+      "name": "Candonga plateada | Ref. 39",
+      "price": "$6.000 COP",
+      "image": "images/mini-27.jpg"
+    },
+    {
+      "name": "Candongas Bambú | Ref. 71",
+      "price": "$6.000 COP",
+      "image": "images/mini-28.jpg"
+    },
+    {
+      "name": "Candongas lisas | Ref. 35",
+      "price": "$6.000 COP",
+      "image": "images/mini-29.jpg"
+    },
+    {
+      "name": "Candongas doradas | Ref. 72",
+      "price": "$6.000 COP",
+      "image": "images/mini-30.jpg"
+    },
+    {
+      "name": "Aretes dorados | Ref. 75",
+      "price": "$6.000 COP",
+      "image": "images/mini-31.jpg"
+    },
+    {
+      "name": "Candongas onduladas doradas | Ref. 91",
+      "price": "$6.000 COP",
+      "image": "images/mini-32.jpg"
+    },
+    {
+      "name": "Candonga plateada | Ref. 92",
+      "price": "$6.000 COP",
+      "image": "images/mini-33.jpg"
     }
   ]
 }
